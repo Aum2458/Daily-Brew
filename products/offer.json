@@ -1,0 +1,35 @@
+{
+  "timezone": "Asia/Kolkata",
+  "dateBoundaryRule": "Inclusive calendar dates in Asia/Kolkata (IST, UTC+05:30): an offer is active from 00:00:00 IST on startDate through 23:59:59 IST on endDate, and automatically hidden before startDate (upcoming) and after endDate (expired).",
+  "activeOfferId": "brew15-winter",
+  "id": "brew15-winter",
+  "title": "Flat 15% off with code BREW15",
+  "description": "Save 15% on all Daily Brew 200 ml × 6 cold brew packs at checkout.",
+  "discountType": "percentage",
+  "couponCode": "BREW15",
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-31",
+  "enabled": true,
+  "offers": [
+    {
+      "id": "brew15-winter",
+      "title": "Flat 15% off with code BREW15",
+      "description": "Save 15% on all Daily Brew 200 ml × 6 cold brew packs at checkout.",
+      "discountType": "percentage",
+      "couponCode": "BREW15",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "enabled": true
+    },
+    {
+      "id": "buy2-get1-free",
+      "title": "Buy 2 get 1 free",
+      "description": "Add any three Daily Brew 200 ml × 6 cold brew packs to your bag and get the third pack free.",
+      "discountType": "bogo",
+      "couponCode": "BREW2GET1",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "enabled": true
+    }
+  ]
+}

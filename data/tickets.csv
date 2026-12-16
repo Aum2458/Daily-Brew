@@ -1,0 +1,31 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,"where is my order??",open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500011,2026-11-28T06:00:00,whatsapp,"Order placed 2 days ago, any dispatch update please?",open
+T504,9876541456,2026-11-27T09:00:00,email,"Still waiting for my cold brew delivery, please check AWB.",open
+T505,9876541456,2026-11-28T07:00:00,whatsapp,"Order shipped days ago and still not delivered!",open
+T506,9876521719,2026-11-27T06:00:00,email,"Order shipped days ago and still not delivered!",open
+T507,9876521719,2026-11-28T06:00:00,email,"Still waiting for my cold brew delivery, please check AWB.",open
+T508,9876587729,2026-11-27T03:00:00,whatsapp,"Where is my order? Tracking hasn't moved since last week.",open
+T509,9876587729,2026-11-28T05:00:00,email,"Where is my order? Tracking hasn't moved since last week.",open
+T510,9876583255,2026-11-27T00:00:00,email,"Order shipped days ago and still not delivered!",open
+T511,9876583255,2026-11-28T04:00:00,whatsapp,"Still waiting for my cold brew delivery, please check AWB.",open
+T512,9876555218,2026-11-27T19:00:00,whatsapp,"Order placed 2 days ago, any dispatch update please?",open
+T513,9876511663,2026-11-25T19:00:00,email,"Where is my order? Tracking hasn't moved since last week.",open
+T514,9876524846,2026-11-24T16:00:00,whatsapp,"Order marked delivered — please confirm who signed for it.",open
+T515,9876593697,2026-11-27T13:00:00,whatsapp,"Order got returned, when will I get my refund?",open
+T516,9876547274,2026-11-24T18:00:00,whatsapp,"Hi, my order still shows packed. When will it ship?",open
+T517,9876565588,2026-11-26T13:00:00,email,"Order shipped days ago and still not delivered!",open
+T518,9876517109,2026-11-28T05:00:00,whatsapp,"Order marked delivered — please confirm who signed for it.",open
+T519,9876593697,2026-11-27T02:00:00,whatsapp,"Order got returned, when will I get my refund?",open
+T520,9876590724,2026-11-25T15:00:00,whatsapp,"Hi, my order still shows packed. When will it ship?",open
+T521,9876578097,2026-11-26T22:00:00,email,"Order shipped days ago and still not delivered!",open
+T522,9876559395,2026-11-27T19:00:00,email,"Order marked delivered — please confirm who signed for it.",open
+T523,9876549515,2026-11-24T15:00:00,whatsapp,"Order got returned, when will I get my refund?",open
+T524,9876563304,2026-11-28T07:00:00,whatsapp,"Order placed 2 days ago, any dispatch update please?",open
+T525,9876524778,2026-11-26T20:00:00,whatsapp,"Where is my order? Tracking hasn't moved since last week.",open
+T526,9876568130,2026-11-28T07:00:00,whatsapp,"Order marked delivered — please confirm who signed for it.",closed
+T527,9876573028,2026-11-27T09:00:00,whatsapp,"Order got returned, when will I get my refund?",closed
+T528,9876584650,2026-11-25T15:00:00,whatsapp,"Hi, my order still shows packed. When will it ship?",closed
+T529,9876540303,2026-11-24T18:00:00,whatsapp,"Order shipped days ago and still not delivered!",closed
+T530,9876554293,2026-11-26T18:00:00,whatsapp,"Order marked delivered — please confirm who signed for it.",closed

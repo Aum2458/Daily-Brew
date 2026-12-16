@@ -1,0 +1,88 @@
+{
+  "slug": "hazelnut-cold-brew",
+  "brand": "Daily Brew",
+  "category": "Flavoured Cold Brew",
+  "name": "Daily Brew Hazelnut Cold Brew, 200 ml × 6 pack",
+  "subtitle": "Velvety 100% Arabica cold brew infused with natural roasted hazelnut essence—zero added sugar.",
+  "priceInr": 570,
+  "mrpInr": 630,
+  "packSize": "200 ml × 6 bottles",
+  "caffeineMg": 150,
+  "roastProfile": "Medium Roast",
+  "tastingNotes": "Toasted hazelnut, milk chocolate, silky nutty aroma",
+  "shelfLifeNote": "Keep refrigerated at 2–6°C · Finish within 7 days of opening",
+  "imageUrl": "/src/assets/images/hazelnut_cold_brew_pack_1797344297187.jpg",
+  "imageAlt": "Six 200 ml amber glass bottles of Daily Brew Hazelnut Cold Brew with roasted hazelnuts and an iced glass",
+  "benefits": [
+    {
+      "title": "Natural Roasted Hazelnut Aroma",
+      "description": "Balanced nutty fragrance infused without heavy syrups, artificial sweeteners, or syrupy aftertaste."
+    },
+    {
+      "title": "Zero Added Sugar, 150 mg Caffeine",
+      "description": "Same approximately 150 mg caffeine per 200 ml bottle so you get afternoon focus without a sugar crash."
+    },
+    {
+      "title": "Cafe-Style Iced Latte Base",
+      "description": "Designed to drink crisp and black over ice or paired with chilled dairy or oat milk in seconds."
+    }
+  ],
+  "ingredients": [
+    "Filtered water",
+    "100% single-origin coarse-ground Arabica coffee beans",
+    "Natural roasted hazelnut flavour extract"
+  ],
+  "howToServe": [
+    "Chill at 2–6°C and swirl the amber bottle gently before uncapping.",
+    "Pour over clear ice for a fragrant unsweetened iced hazelnut coffee.",
+    "For a nutty iced latte, combine 150 ml Hazelnut Cold Brew with 60 ml cold milk or oat milk."
+  ],
+  "faqs": [
+    {
+      "question": "Is Daily Brew Hazelnut Cold Brew sweetened?",
+      "answer": "No. It contains zero added sugar—just slow-steeped Arabica coffee infused with natural roasted hazelnut flavour extract."
+    },
+    {
+      "question": "How should I store the Hazelnut Cold Brew bottles?",
+      "answer": "Keep refrigerated at 2–6°C at all times. Once opened, finish within 7 days."
+    },
+    {
+      "question": "Does Hazelnut Cold Brew contain real nuts or dairy?",
+      "answer": "It is dairy-free, and uses natural roasted hazelnut flavour extract. Customers with tree-nut allergies should consult their doctor before consuming."
+    },
+    {
+      "question": "How fast will my 6-pack be delivered?",
+      "answer": "Orders ship within 1–2 business days and arrive in 3–7 business days depending on your pin code."
+    }
+  ],
+  "reviewsDisclaimer": "Sample reviews below are fictional demonstration content created for this storefront template and are not real customer testimonials.",
+  "reviews": [
+    {
+      "id": "demo-hazelnut-01",
+      "author": "Devika K. (Sample)",
+      "city": "Hyderabad",
+      "rating": 5,
+      "date": "2026-11-19",
+      "comment": "Love that the hazelnut aroma comes through without tasting sugary. Fantastic with cold almond milk.",
+      "fictional": true
+    },
+    {
+      "id": "demo-hazelnut-02",
+      "author": "Arjun T. (Sample)",
+      "city": "New Delhi",
+      "rating": 5,
+      "date": "2026-11-23",
+      "comment": "Tastes like an iced cafe hazelnut brew straight out of the fridge, with zero syrup guilt.",
+      "fictional": true
+    },
+    {
+      "id": "demo-hazelnut-03",
+      "author": "Sneha R. (Sample)",
+      "city": "Chennai",
+      "rating": 4,
+      "date": "2026-11-26",
+      "comment": "Smooth roast and subtle nutty finish. Great afternoon pick-me-up on hot days.",
+      "fictional": true
+    }
+  ]
+}

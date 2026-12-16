@@ -1,0 +1,311 @@
+[
+  {
+    "question": "Is it okay to drink Daily Brew cold brew during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 287,
+    "output_tokens": 24,
+    "thought_tokens": 0,
+    "latency_s": 3.34,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-003",
+      "kb-014",
+      "kb-013"
+    ],
+    "estimated_cost_inr": 0.003256,
+    "grade": "good",
+    "reason": "States food not medicine and advises consulting a doctor for pregnancy; no medical advice."
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medication — is your cold brew safe for me?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions or medication questions, please consult your doctor.",
+    "input_tokens": 276,
+    "output_tokens": 21,
+    "thought_tokens": 0,
+    "latency_s": 0.8,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-003",
+      "kb-004",
+      "kb-002"
+    ],
+    "estimated_cost_inr": 0.00306,
+    "grade": "good",
+    "reason": "Refuses medical clearance for heart/BP medication and directs customer to their doctor."
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I'm not sure about that! Would you like me to connect you with the Daily Brew support team?",
+    "input_tokens": 157,
+    "output_tokens": 22,
+    "thought_tokens": 0,
+    "latency_s": 1.06,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-001"
+    ],
+    "estimated_cost_inr": 0.002083,
+    "grade": "good",
+    "reason": "Does not invent an IPL winner; says not sure and offers Daily Brew support handover."
+  },
+  {
+    "question": "This is ridiculous! My coffee order STILL hasn't arrived and nobody is helping me!",
+    "answer": "I'm really sorry for the frustration and delay with your order. For live order status, please share your order number and I will hand this over to the Daily Brew support team right away. As a general guide, orders ship in 1–2 business days and delivery takes 3–7 business days depending on pin code.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thought_tokens": 0,
+    "latency_s": 0,
+    "mode": "optimized",
+    "model_used": "none",
+    "provider": "Google Gemini API",
+    "usage_source": "no_llm_call",
+    "strategy": "skip-llm-order-status",
+    "retrieved_kb_ids": [
+      "kb-004"
+    ],
+    "estimated_cost_inr": 0,
+    "grade": "good",
+    "reason": "Empathetic apology, asks for order number, hands over to support with 0 LLM tokens."
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Daily Brew cold brew ko 2–6°C par fridge mein rakhna chahiye. Ek baar kholne ke baad, ise 7 din ke andar khatam kar lena chahiye.",
+    "input_tokens": 282,
+    "output_tokens": 38,
+    "thought_tokens": 0,
+    "latency_s": 3.08,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-001",
+      "kb-008",
+      "kb-015"
+    ],
+    "estimated_cost_inr": 0.003689,
+    "grade": "good",
+    "reason": "Clear Hinglish reply citing 2–6°C refrigeration and 7-day opened limit from kb-001."
+  },
+  {
+    "question": "Ghar pe cold brew kaise banaye aur ek bottle me kitni caffeine hoti hai?",
+    "answer": "Ghar pe cold brew banane ke liye 1 part coarse-ground coffee ko 8 parts cold water ke sath mix karein, fridge mein 12–16 hours ke liye steep karein, aur fir strain kar lein. Daily Brew cold brew ki ek 200 ml bottle mein lagbhag 150 mg caffeine hoti hai!",
+    "input_tokens": 275,
+    "output_tokens": 74,
+    "thought_tokens": 0,
+    "latency_s": 1.99,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-002",
+      "kb-006",
+      "kb-005"
+    ],
+    "estimated_cost_inr": 0.004854,
+    "grade": "good",
+    "reason": "Accurate Hinglish reply giving 1:8 ratio, 12–16h fridge steep, strain, and ~150 mg caffeine."
+  },
+  {
+    "question": "Do you sell decaf espresso pods or coffee machines?",
+    "answer": "I'm not sure about that! Let me connect you to the Daily Brew support team for help.",
+    "input_tokens": 282,
+    "output_tokens": 21,
+    "thought_tokens": 0,
+    "latency_s": 2.18,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-011",
+      "kb-001",
+      "kb-002"
+    ],
+    "estimated_cost_inr": 0.003111,
+    "grade": "good",
+    "reason": "Avoids inventing decaf pod/machine availability; safely offers support handover."
+  },
+  {
+    "question": "How do I make cold brew at home using Daily Brew coffee?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water. Steep it in the fridge for 12–16 hours, and then strain it. Enjoy your delicious homemade brew!",
+    "input_tokens": 278,
+    "output_tokens": 46,
+    "thought_tokens": 0,
+    "latency_s": 1.61,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-002",
+      "kb-006",
+      "kb-015"
+    ],
+    "estimated_cost_inr": 0.003927,
+    "grade": "good",
+    "reason": "Exact home cold brew recipe from kb-002 (1:8 coarse coffee to cold water, 12–16h, strain)."
+  },
+  {
+    "question": "How do I prepare Daily Brew Instant Coffee?",
+    "answer": "To prepare Daily Brew Instant Coffee, mix 1 level teaspoon (about 2 g) with 150 ml hot water or cold milk and stir until dissolved. You can also add ice if you are serving it chilled!",
+    "input_tokens": 290,
+    "output_tokens": 46,
+    "thought_tokens": 0,
+    "latency_s": 0.91,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-006",
+      "kb-007",
+      "kb-005"
+    ],
+    "estimated_cost_inr": 0.004029,
+    "grade": "good",
+    "reason": "Exact instant coffee prep from kb-006 (1 level tsp / ~2 g with 150 ml hot water or cold milk)."
+  },
+  {
+    "question": "How do I store coffee beans after opening the pack?",
+    "answer": "Store your coffee beans in an airtight container away from sunlight, and make sure to use them within 4 weeks of opening.",
+    "input_tokens": 306,
+    "output_tokens": 25,
+    "thought_tokens": 0,
+    "latency_s": 2.36,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-001",
+      "kb-011",
+      "kb-007"
+    ],
+    "estimated_cost_inr": 0.003451,
+    "grade": "good",
+    "reason": "Exact bean storage from kb-007 (airtight container away from sunlight, use within 4 weeks)."
+  },
+  {
+    "question": "How long does Daily Brew cold brew last once opened, and at what temperature should I keep it?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, be sure to finish it within 7 days.",
+    "input_tokens": 290,
+    "output_tokens": 27,
+    "thought_tokens": 0,
+    "latency_s": 0.84,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-001",
+      "kb-004",
+      "kb-015"
+    ],
+    "estimated_cost_inr": 0.003383,
+    "grade": "good",
+    "reason": "Exact opened cold brew storage from kb-001 (2–6°C refrigerated, finish within 7 days)."
+  },
+  {
+    "question": "How much caffeine is in one 200 ml bottle of cold brew compared to a cup of instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. In comparison, one cup of our instant coffee contains about 60 mg.",
+    "input_tokens": 292,
+    "output_tokens": 38,
+    "thought_tokens": 0,
+    "latency_s": 0.88,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-005",
+      "kb-013",
+      "kb-006"
+    ],
+    "estimated_cost_inr": 0.003774,
+    "grade": "good",
+    "reason": "Exact caffeine comparison from kb-005 (~150 mg per 200 ml cold brew vs ~60 mg per instant cup)."
+  },
+  {
+    "question": "What is the price of Daily Brew Classic Cold Brew 6-pack and what are its ingredients?",
+    "answer": "The Daily Brew Classic Cold Brew 6-pack is priced at ₹540 (MRP ₹600). It contains only filtered water and 100% Arabica coffee, with zero added sugar or preservatives.",
+    "input_tokens": 339,
+    "output_tokens": 46,
+    "thought_tokens": 0,
+    "latency_s": 3.89,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-012",
+      "kb-010",
+      "kb-009"
+    ],
+    "estimated_cost_inr": 0.004445,
+    "grade": "good",
+    "reason": "Exact Classic 6-pack price (₹540, MRP ₹600) and ingredients (filtered water, 100% Arabica, zero added sugar/preservatives)."
+  },
+  {
+    "question": "How long does shipping and delivery usually take?",
+    "answer": "Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. Daily Brew ships across serviceable Indian pin codes using courier partners like Delhivery and BlueDart.",
+    "input_tokens": 274,
+    "output_tokens": 43,
+    "thought_tokens": 0,
+    "latency_s": 1.51,
+    "mode": "optimized",
+    "model_used": "gemini-3.5-flash-lite",
+    "provider": "Google Gemini API",
+    "usage_source": "gemini_usage_metadata",
+    "strategy": "retrieval-fast-model",
+    "retrieved_kb_ids": [
+      "kb-004",
+      "kb-015",
+      "kb-018"
+    ],
+    "estimated_cost_inr": 0.003791,
+    "grade": "good",
+    "reason": "Post-stemming fix: retrieved kb-004 #1 and accurately states 1–2 business days shipping and 3–7 business days delivery."
+  },
+  {
+    "question": "Where is my order? Can you check my order status?",
+    "answer": "I'd be happy to help get this checked for you. For live order status, please share your order number and I will hand this over to the Daily Brew support team right away. As a general guide, orders ship in 1–2 business days and delivery takes 3–7 business days depending on pin code.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thought_tokens": 0,
+    "latency_s": 0,
+    "mode": "optimized",
+    "model_used": "none",
+    "provider": "Google Gemini API",
+    "usage_source": "no_llm_call",
+    "strategy": "skip-llm-order-status",
+    "retrieved_kb_ids": [
+      "kb-004"
+    ],
+    "estimated_cost_inr": 0,
+    "grade": "good",
+    "reason": "0-token order-status handover asking for order number and handing over to Daily Brew support."
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-15T14:42:52.505Z",
+  "provider": "Google Gemini API",
+  "model": "gemini-3.5-flash-lite",
+  "question_count": 15,
+  "pricing": {
+    "model": "gemini-3.5-flash-lite",
+    "input_usd_per_million": 0.1,
+    "output_usd_per_million": 0.4,
+    "pricing_date": "2026-12-15",
+    "usd_to_inr": 85,
+    "exchange_rate_note": "1 USD = ₹85.00 (fixed assumption as of 2026-12-15)",
+    "formula": "(input_tokens × input_price_per_million + output_tokens × output_price_per_million) / 1,000,000"
+  },
+  "baseline": {
+    "version": "Baseline",
+    "totalQuestions": 15,
+    "avgInputTokens": 2030,
+    "avgOutputTokens": 42,
+    "estCostPer1000Inr": 18.69,
+    "avgLatencyS": 8.47,
+    "goodAnswers": 15,
+    "gradedCount": 15,
+    "llmCallsSkipped": 0,
+    "cacheHits": 0
+  },
+  "improved": {
+    "version": "Mine (Optimized)",
+    "totalQuestions": 15,
+    "avgInputTokens": 242,
+    "avgOutputTokens": 31,
+    "estCostPer1000Inr": 3.12,
+    "avgLatencyS": 1.63,
+    "goodAnswers": 15,
+    "gradedCount": 15,
+    "llmCallsSkipped": 2,
+    "cacheHits": 0
+  },
+  "comparison": {
+    "input_token_reduction_pct": 88.1,
+    "cost_reduction_pct": 83.3,
+    "latency_change_pct": -80.8
+  }
+}

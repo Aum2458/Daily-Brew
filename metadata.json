@@ -1,0 +1,6 @@
+{
+  "name": "Daily Brew",
+  "description": "Daily Brew storefront product template, Brew Buddy AI assistant, and customer order tracking support tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
